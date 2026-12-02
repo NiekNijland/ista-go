@@ -4,6 +4,8 @@ All notable changes to `ista-go` will be documented in this file.
 
 ## Unreleased
 
+## v0.1.0 - 2026-12-02
+
 ### Added
 
 - Go port of `ista-rust`: login chain (`/home/login`, Keycloak form, `/signin-oidc`), `GetUserValues`, `GetConsumptionValues`, `GetMonthlyConsumption` with polling on HTTP 425, `GetConsumptionAverages`, `GetProfile`, `GetSettings`, `RefreshSession`, `Stats`, `ResetStats` and `ResetSession`.
